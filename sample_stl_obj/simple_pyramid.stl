@@ -1,0 +1,45 @@
+solid simple_pyramid
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 1 1 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 1 1 0
+      vertex 0 1 0
+    endloop
+  endfacet
+
+  facet normal 0 -0.70710678 0.70710678
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 0.5 0.5 1
+    endloop
+  endfacet
+  facet normal 0.70710678 0 0.70710678
+    outer loop
+      vertex 1 0 0
+      vertex 1 1 0
+      vertex 0.5 0.5 1
+    endloop
+  endfacet
+  facet normal 0 0.70710678 0.70710678
+    outer loop
+      vertex 1 1 0
+      vertex 0 1 0
+      vertex 0.5 0.5 1
+    endloop
+  endfacet
+  facet normal -0.70710678 0 0.70710678
+    outer loop
+      vertex 0 1 0
+      vertex 0 0 0
+      vertex 0.5 0.5 1
+    endloop
+  endfacet
+endsolid simple_pyramid
