@@ -24,11 +24,13 @@ Qt + VTK 메시 뷰어 **Rabit**에 사실적 렌더링 기능을 더한 프로�
 | VTK (`GUISupportQt` 포함) | 필수 | 9.6 | |
 | Assimp | 선택 | 5.x | 있으면 **FBX 열기** 지원 |
 | VTK `RenderingRayTracing` 모듈 + OSPRay | 선택 | OSPRay 3.2.0 | 있으면 **Render 모드 레이트레이싱** 지원 |
+| FBX 모델 | 선택 | Unreal Engine 5.7~5.8 | 본 프로젝트에서 사용한 FBX 파일 |
 
 선택 항목이 없어도 빌드는 됩니다. 이때 CMake가 경고를 출력하고 해당 기능만 빠집니다.
 
 - Assimp가 없으면: `Assimp not found: building without FBX support`
 - VTK가 RenderingRayTracing 없이 빌드됐으면: `ray tracing disabled`
+- FBX 모델은 다음 페이지에서 구매 가능: https://www.fab.com/listings/60ae1471-b87a-4f85-a720-2c45ea55487a
 
 ### 2. 설정 (configure)
 
